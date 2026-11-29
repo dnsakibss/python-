@@ -6,5 +6,5 @@ print(name.startswith("sak"))
 print(name.startswith("Sak"))
 print(name.startswith("Sak"))
 print(name.capitalize())#only start character
-print(name.upper())#full
+print(name.upper())#full  
 

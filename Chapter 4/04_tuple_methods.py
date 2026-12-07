@@ -12,3 +12,10 @@ k= a.index("AZHAR")
 print(i)
 print(j)
 print(k)
+print(len(a))
+
+sliced= a[1:4]
+print(sliced)
+
+a,b,c,d,e,f,g = a #unpacking, Tuples can be unpacked into individual varibales 
+print(a,b,c,d,e,f,g)
